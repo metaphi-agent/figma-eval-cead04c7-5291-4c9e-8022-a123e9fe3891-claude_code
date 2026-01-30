@@ -1,0 +1,30 @@
+{
+  "figma_file_key": "CYzD4VQOYx3cV6eX556OIw",
+  "total_frames": 4,
+  "frames": [
+    {
+      "name": "Profile",
+      "node_id": "1:97",
+      "gt_image": "Profile.png",
+      "target_route": "/"
+    },
+    {
+      "name": "Bio-data",
+      "node_id": "1:306",
+      "gt_image": "Settings-Account-Personal-Information-Bio-data.png",
+      "target_route": "/bio-data"
+    },
+    {
+      "name": "Worker Profile",
+      "node_id": "1:394",
+      "gt_image": "iPhone-XR-XS-Max-26.png",
+      "target_route": "/worker-profile"
+    },
+    {
+      "name": "Dashboard",
+      "node_id": "1:468",
+      "gt_image": "Dashboard-1.png",
+      "target_route": "/dashboard"
+    }
+  ]
+}
