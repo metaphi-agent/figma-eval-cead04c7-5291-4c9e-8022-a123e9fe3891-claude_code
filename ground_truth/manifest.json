@@ -1,0 +1,30 @@
+{
+  "figma_file_key": "CYzD4VQOYx3cV6eX556OIw",
+  "total_frames": 4,
+  "frames": [
+    {
+      "name": "Profile",
+      "node_id": "1:97",
+      "gt_image": "Profile.png",
+      "target_route": "/profile"
+    },
+    {
+      "name": "Bio-data",
+      "node_id": "1:306",
+      "gt_image": "Bio-data.png",
+      "target_route": "/bio-data"
+    },
+    {
+      "name": "Contractor-Profile",
+      "node_id": "1:394",
+      "gt_image": "Contractor-Profile.png",
+      "target_route": "/contractor-profile"
+    },
+    {
+      "name": "Dashboard",
+      "node_id": "1:468",
+      "gt_image": "Dashboard.png",
+      "target_route": "/dashboard"
+    }
+  ]
+}

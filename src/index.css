@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* Design tokens from Figma */
+@theme {
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Primary colors */
+  --color-primary: #0601B4;
+  --color-primary-black: #181D27;
+  --color-primary-gray: #555555;
+
+  /* Gray palette */
+  --color-gray-light: #D7D7D7;
+  --color-gray-dark: #ABABAB;
+  --color-gray-very-light: #F9F9F9;
+  --color-gray-muted: #6B6B6B;
+
+  /* Accent colors */
+  --color-accent-red: #F45B5B;
+  --color-accent-coral: #F45B5B;
+
+  /* Shadows */
+  --shadow-card: 0 4px 44px rgba(0, 0, 0, 0.06);
+  --shadow-tab: 0 0 64px rgba(37, 35, 35, 0.1);
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/dmsans/v15/rP2Hp2ywxg089UriCZOIHQ.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/dmsans/v15/rP2Hp2ywxg089UriCZOIHQ.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/dmsans/v15/rP2Hp2ywxg089UriCZOIHQ.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v21/pxiByp8kv8JHgFVrLGT9Z1xlEA.woff2) format('woff2');
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-gray-very-light);
+}
+
+/* Utility classes */
+.text-primary {
+  color: var(--color-primary);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+.shadow-tab {
+  box-shadow: var(--shadow-tab);
+}
